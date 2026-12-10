@@ -1,29 +1,30 @@
-# Descrición
+# IABasicaGrafos
 
-Emprega este arquivo para describir os cambios do teu proxecto.
+Modificaciones añadidas al proyecto IABasicaGrafos
 
-Utiliza o formato en markdown coas marcas básicas que aparcen no seguinte exemplo:
+## Descipción
+Para este ejercicio se ha añadido una nueva escena y se ha modificado el script TanksWaypointsFollow.
 
-# Título principal
-## Subtítulo
+Hemos usado de ejemplo base ña escena TanksWayPoints.
 
-Texto normal con **negriña** e *cursiva*.
+## Escena
 
-- Lista 1
-- Lista 2
+Se ha añadido 4 nuevos puntos y se han modificado la posición de algunos de los ya creados.
 
-[Ligazón](https://exemplo.com)
+## Funcionamiento
 
+Para el nuevo funcionamiento hemos creado 4 nuevo puntos y los hemos asignado al array, luego hemos añadido en el otro array los links de los nuevos puntos y modificado algunos para adaptar los cambios.
+Tambien hemos añadido un nuevo boton en el canvas para que no lleve a un nuevo punto (Military).
+
+## Código
+
+Dentro del código el mayor cambio fue añadir el método para el nuevo punto.
 
 ```csharp
-using UnityEngine;
-
-public class OlaMundo : MonoBehaviour
+public void GotoMilitary()
 {
-    void Start()
-    {
-        Debug.Log("Ola, mundo desde C#!");
-    }
+    graph.AStar(currentNode, waypoints[8]);
+    currentWP = 0;
 }
 
 ```
